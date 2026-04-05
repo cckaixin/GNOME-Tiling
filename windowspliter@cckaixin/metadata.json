@@ -1,0 +1,9 @@
+{
+  "name": "Window Spliter",
+  "description": "Split the window freestyle",
+  "uuid": "windowspliter@cckaixin",
+  "settings-schema": "org.gnome.shell.extensions.windowspliter",
+  "shell-version": [
+    "42"
+  ]
+}

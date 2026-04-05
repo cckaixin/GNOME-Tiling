@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.windowspliter"
+          path="/org/gnome/shell/extensions/windowspliter/">
+
+    <key name="edge-size" type="i">
+      <default>50</default>
+      <summary>Edge hot zone size in pixels</summary>
+      <description>How close the cursor must be to a screen edge to trigger a tiling zone.</description>
+      <range min="10" max="200"/>
+    </key>
+
+    <key name="gap-size" type="i">
+      <default>0</default>
+      <summary>Gap between tiled windows in pixels</summary>
+      <description>Padding around each tiled window. Set to 0 for no gaps.</description>
+      <range min="0" max="64"/>
+    </key>
+
+  </schema>
+</schemalist>
