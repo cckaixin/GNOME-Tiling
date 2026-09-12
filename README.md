@@ -13,11 +13,11 @@ Built for GNOME Shell 42 (Ubuntu 22.04).
 
 ```bash
 # Clone the repo
-git clone https://github.com/<your-username>/GNOME-Tiling.git
+git clone https://github.com/cckaixin/GNOME-Tiling.git
 
 # Move the extension folder into the GNOME Shell extensions directory
-mv windowspliter/windowspliter@cckaixin \
-    ~/.local/share/gnome-shell/extensions/
+cd GNOME-Tiling
+cp windowspliter@cckaixin ~/.local/share/gnome-shell/extensions/
 
 # Restart GNOME Shell so it discovers the new extension
 #   X11:    press Alt+F2, type 'r', press Enter
